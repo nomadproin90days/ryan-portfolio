@@ -12,7 +12,7 @@ export default function HealthcarePage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-32 pb-20 flex flex-col items-start min-h-[70vh]"
+      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-10 pb-20 flex flex-col items-start min-h-[70vh]"
     >
       <Link to="/#projects" className="text-sm font-medium text-muted-foreground hover:text-foreground mb-12 flex items-center gap-2">
         ← Back to Projects
@@ -46,10 +46,10 @@ export default function HealthcarePage() {
       <section className="w-full flex justify-between gap-12 flex-col md:flex-row mb-32 border-b border-border pb-10">
          <div className="w-full max-w-[200px]">
             <p className="text-sm font-semibold tracking-wide uppercase text-muted-foreground mb-4">Overview</p>
-            <p className="text-muted-foreground text-sm font-medium">Healthcare Startup Platform</p>
+            <p className="text-muted-foreground text-sm font-medium">Medical communications company</p>
          </div>
          <div className="flex-1 max-w-[600px] text-lg text-foreground/80 leading-relaxed font-medium">
-            <p>Solving the strict carrier compliance issue for automated medical SMS alerts while maintaining HIPAA-aware architecture. We unblocked high-volume traffic limits for 800+ clients.</p>
+            <p>Solving the strict carrier compliance issue for automated medical SMS alerts while maintaining HIPAA-aware architecture. I unblocked high-volume traffic limits for 800+ clinics.</p>
          </div>
       </section>
 
@@ -57,15 +57,15 @@ export default function HealthcarePage() {
       {[
         { 
           title: "The Problem", 
-          desc: "Carriers globally have aggressively tightened SMS filtering under A2P 10DLC. The client, a medical communications company, was experiencing 60% failure rates on critical appointment remiders because their traffic was flagged as automated spam."
+          desc: "US carriers have tightened SMS filtering under A2P 10DLC. The client, a medical communications company, was experiencing 60% failure rates on critical appointment reminders because their traffic was flagged as automated spam."
         },
         { 
           title: "The Solution", 
-          desc: "We rebuilt their registration pipeline by establishing verified brand relationships and distinct campaign use cases per sub-account. The infrastructure was migrated to support segregated messaging pools, guaranteeing HIPAA separation while fully registering each number."
+          desc: "I rebuilt their registration pipeline by establishing verified brand relationships and distinct campaign use cases per sub-account. The infrastructure was migrated to support segregated messaging pools, designed for HIPAA-aware separation while fully registering each number."
         },
         { 
           title: "The Results", 
-          desc: "Successfully unblocked 800+ clinic sub-accounts. The message delivery rate rose from under 40% to 99.9%. SMS marketing and direct medical communications operate securely, natively, and automatically without constant blocklist threats."
+          desc: "Successfully unblocked 800+ clinics. The message delivery rate rose from under 40% to 99.9%. SMS marketing and direct medical communications operate on the registered infrastructure."
         }
       ].map((section, idx) => (
         <motion.section 

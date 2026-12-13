@@ -1,44 +1,48 @@
 # Luxetide Studio
 
-> Luxetide Studio is a technical automation studio founded by Ryan Christmas,
-> specializing in CRM automation, AI workflows, and full-stack development
-> for agencies and startups.
+> Luxetide Studio is Ryan Christmas's studio for home service businesses
+> and the agencies that serve them. He sets up lead follow-up, CRM,
+> customer engagement, online presence, client success, and short-form video.
 
 ## Key Facts
-- Founded by Ryan Christmas, based in Puerto Escondido, Oaxaca, Mexico
-- Manages CRM operations for 184 contractor businesses via GoHighLevel
-- Completed 800+ SMS compliance (A2P 10DLC) migrations
-- Reduced client onboarding time from 7 days to under 48 hours
-- Maintains 99.9% system uptime across managed portfolio
-- Published April 2026 performance recap covering 0.9% 30-day churn,
-  114 active clients, and $7.1K in logged SEO expansion revenue
+- Ryan Christmas, based in Puerto Escondido, Oaxaca, Mexico
+- Originally from Toronto, Canada
+- Working remotely across time zones since 2019
+- Primary clients: home service businesses (contractors, exteriors, property maintenance, cleaning, pool and spa)
+- Also works with digital marketing agencies that need an operator for their clients' leads, follow-up, CRM, and onboarding
+- GoHighLevel automations, including a contractor CRM network of 184 sub-accounts
+- Short-form video editing and LuxeTide Clipper, a free on-device clipping app for Mac
+- Personal brand for people moving abroad: @nomadproin90days
 
 ## Services
-- GoHighLevel CRM automation and sub-account management
-- AI workflow automation (Voice AI, n8n, Zapier, Make)
-- Full-stack web development (Next.js, React, TypeScript, Supabase)
-- A2P 10DLC and HIPAA compliance architecture
-- Google Ads API management at portfolio scale
-- Revenue operations (Stripe billing, DNS, compliance)
-- Strategy consulting (brand positioning, go-to-market, launch roadmaps)
+- Lead follow-up and CRM setup (speed-to-lead, nurture, GoHighLevel)
+- Appointment setting and customer engagement
+- Websites, Google Business Profiles, and reviews
+- Client success, onboarding, and operations
+- Short-form video from recorded calls, plus creator-campaign clips
+- LuxeTide Clipper, a free on-device Mac app for clipping long video
+
+## Pages
+- Home: https://luxetidestudio.com/
+- About: https://luxetidestudio.com/about
+- Content and Video: https://luxetidestudio.com/content
+- Digital Nomads (separate from the business pages): https://luxetidestudio.com/digital-nomads
+- Contact: https://luxetidestudio.com/contact
 
 ## Case Studies
+- Contractors CRM Network: https://luxetidestudio.com/case-studies/contractors
+- Medical Compliance Scaling: https://luxetidestudio.com/case-studies/healthcare
 - Client Success Ops, Automated: https://luxetidestudio.com/case-studies/csm-operations
-  Contract CSM engagement for a paid-ads lead generation agency, rebuilt as a
-  command-line operating system. Preflight health checks, multi-account CRM inbox
-  triage, dashboard scraping and contact logging, a browser layer migrated off a
-  broken CDP dependency, and a five-part single-SKU upsell engine.
+- Sales Co-pilot and Client Portal: https://luxetidestudio.com/case-studies/clarity
 
 ## Writing
 - April 2026 Performance Recap: https://luxetidestudio.com/blog/april-2026-performance
-
-## Tech Stack
-GoHighLevel, Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL,
-Vercel, Voice AI, n8n, Google Ads API, Stripe, Playwright, Python
+- Build Journey: https://luxetidestudio.com/journey
 
 ## Contact
-- Business Email: ryan@luxetidestudio.com
+- Email: ryan@luxetidestudio.com
 - Website: https://luxetidestudio.com
-- LinkedIn: https://linkedin.com/in/ryanxmas
+- LinkedIn: https://www.linkedin.com/in/ryan-christmas-874845363
 - GitHub: https://github.com/nomadproin90days
-- Booking: https://link.luxetidestudio.com/widget/booking/ewffe
+- Instagram: https://www.instagram.com/nomadproin90days/
+- Booking: https://link.msgsndr.com/widget/booking/Ti4Dt85I47B5xG3rPUDJ

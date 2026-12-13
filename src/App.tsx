@@ -1,6 +1,9 @@
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router";
-import { AnimatePresence } from "motion/react";
+import { AnimatePresence, MotionConfig } from "motion/react";
 import Home from "./pages/Home";
+import About from "./pages/About";
+import Content from "./pages/Content";
+import DigitalNomads from "./pages/DigitalNomads";
 import ContractorsPage from "./pages/CaseStudies/Contractors";
 import HealthcarePage from "./pages/CaseStudies/Healthcare";
 import CsmOperationsPage from "./pages/CaseStudies/CsmOperations";
@@ -23,6 +26,9 @@ export function AnimatedRoutes() {
       <Routes location={location} key={location.pathname}>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/content" element={<Content />} />
+          <Route path="/digital-nomads" element={<DigitalNomads />} />
           <Route path="/case-studies/contractors" element={<ContractorsPage />} />
           <Route path="/case-studies/healthcare" element={<HealthcarePage />} />
           <Route path="/case-studies/csm-operations" element={<CsmOperationsPage />} />
@@ -43,9 +49,11 @@ export function AnimatedRoutes() {
 
 function App() {
   return (
-    <Router>
-      <AnimatedRoutes />
-    </Router>
+    <MotionConfig reducedMotion="user">
+      <Router>
+        <AnimatedRoutes />
+      </Router>
+    </MotionConfig>
   );
 }
 

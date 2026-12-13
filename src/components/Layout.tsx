@@ -1,82 +1,141 @@
-import { Outlet, Link } from "react-router";
+import { Outlet, Link, NavLink } from "react-router";
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import {
+  EMAIL,
+  GITHUB_URL,
+  INSTAGRAM_URL,
+  LINKEDIN_URL,
+} from "../lib/site";
+
+const NAV = [
+  { to: "/about", label: "About" },
+  { to: "/content", label: "Content & Video" },
+  { to: "/#projects", label: "Work" },
+  { to: "/digital-nomads", label: "Digital Nomads" },
+  { to: "/journey", label: "Journey" },
+];
 
 export default function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const close = () => setMenuOpen(false);
 
   return (
-    <div className="min-h-screen flex flex-col items-center">
-      {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 px-5 md:px-14 h-16 flex items-center justify-between bg-white/85 dark:bg-black/85 backdrop-blur-xl border-b border-black/5 dark:border-white/5 transition-colors">
-        <Link to="/" className="font-sans text-base font-semibold tracking-tight text-foreground no-underline" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-          Luxetide Studio
-        </Link>
-        
-        <div className="flex items-center gap-8">
-          <ul className="hidden md:flex gap-7 list-none m-0 p-0">
-            <li><a href="/journey" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">Journey</a></li>
-            <li><a href="/#projects" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">Projects</a></li>
-            <li><a href="/#writing" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">Writing</a></li>
-            <li><a href="/#process" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">Process</a></li>
-            <li><a href="/#about" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">About</a></li>
-            <li><a href="/transcriber" className="text-[13px] text-muted-foreground hover:text-foreground transition-colors tracking-wide">Free Transcriber Tool</a></li>
-          </ul>
-          <Link to="/contact" className="hidden md:inline-flex text-xs font-medium text-primary-foreground bg-primary px-5 py-2.5 rounded-full hover:-translate-y-[1px] hover:shadow-lg transition-all tracking-wide">
-            Get in touch
-          </Link>
-          <button 
-            className="md:hidden flex flex-col gap-[5px] p-2 z-50 bg-transparent border-none"
-            onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Menu"
-          >
-            <span className={`block w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? 'rotate-45 translate-y-[7px]' : ''}`}></span>
-            <span className={`block w-5 h-0.5 bg-foreground transition-opacity ${menuOpen ? 'opacity-0' : ''}`}></span>
-            <span className={`block w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? '-rotate-45 -translate-y-[7px]' : ''}`}></span>
-          </button>
-        </div>
-      </nav>
+    <div className="min-h-screen flex flex-col">
+      <a
+        href="#content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[80] focus:bg-ember focus:text-ink focus:px-4 focus:py-2 focus:rounded-full"
+      >
+        Skip to content
+      </a>
 
-      {/* Mobile Menu */}
+      <header className="fixed top-0 inset-x-0 z-50">
+        <div className="bg-ember text-ink">
+          <Link
+            to="/digital-nomads#free-pdf"
+            className="block px-4 py-2 text-center text-[13px] font-semibold leading-snug hover:bg-black/10"
+          >
+            Free PDF: 7 remote gigs after landing abroad
+            <span aria-hidden="true"> →</span>
+          </Link>
+        </div>
+
+        <nav
+          className="px-5 md:px-10 h-16 flex items-center justify-between bg-[#0e0d0b]/90 backdrop-blur-xl border-b border-white/10"
+          aria-label="Primary"
+        >
+          <Link to="/" className="font-display text-base font-semibold tracking-tight text-foreground no-underline">
+            Luxetide Studio
+          </Link>
+
+          <div className="flex items-center gap-6">
+            <ul className="hidden lg:flex gap-5 list-none m-0 p-0">
+              {NAV.map((item) => (
+                <li key={item.to}>
+                  <NavLink
+                    to={item.to}
+                    className="text-[13px] text-muted-foreground hover:text-foreground transition-colors"
+                  >
+                    {item.label}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+            <Link to="/contact" className="hidden lg:inline-flex btn-ember !py-2 !px-4 text-sm">
+              Get in touch
+            </Link>
+            <button
+              type="button"
+              className="lg:hidden flex flex-col gap-[5px] p-2 bg-transparent border-none"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-menu"
+            >
+              <span className={`block w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? "rotate-45 translate-y-[7px]" : ""}`} />
+              <span className={`block w-5 h-0.5 bg-foreground transition-opacity ${menuOpen ? "opacity-0" : ""}`} />
+              <span className={`block w-5 h-0.5 bg-foreground transition-transform ${menuOpen ? "-rotate-45 -translate-y-[7px]" : ""}`} />
+            </button>
+          </div>
+        </nav>
+      </header>
+
       <AnimatePresence>
         {menuOpen && (
-          <motion.div 
-            initial={{ opacity: 0, y: -20 }}
+          <motion.div
+            id="mobile-menu"
+            initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="fixed top-16 left-0 right-0 bg-white/97 dark:bg-black/97 backdrop-blur-xl border-b border-border z-40 flex flex-col px-5 py-6 gap-5 md:hidden"
+            exit={{ opacity: 0, y: -12 }}
+            className="fixed left-0 right-0 top-[var(--site-header)] bg-[#0e0d0b]/97 backdrop-blur-xl border-b border-white/10 z-40 flex flex-col px-5 py-6 gap-4 lg:hidden"
           >
-            <a href="/journey" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">Journey</a>
-            <a href="/#projects" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">Projects</a>
-            <a href="/#writing" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">Writing</a>
-            <a href="/#process" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">Process</a>
-            <a href="/#about" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">About</a>
-            <a href="/transcriber" onClick={() => setMenuOpen(false)} className="text-base text-muted-foreground hover:text-foreground transition-colors">Free Transcriber Tool</a>
-            <Link to="/contact" onClick={() => setMenuOpen(false)} className="text-base text-primary font-medium mt-2">Get in touch →</Link>
+            {NAV.map((item) => (
+              <Link key={item.to} to={item.to} onClick={close} className="text-base text-foreground">
+                {item.label}
+              </Link>
+            ))}
+            <Link to="/#writing" onClick={close} className="text-base text-muted-foreground">
+              Writing
+            </Link>
+            <Link to="/contact" onClick={close} className="text-base text-ember-soft font-semibold mt-1">
+              Get in touch
+            </Link>
           </motion.div>
         )}
       </AnimatePresence>
 
-      <main className="w-full flex-1 flex flex-col pb-20 pt-16 mt-0">
+      <main id="content" className="w-full flex-1 flex flex-col pb-16 pt-[var(--site-header)]">
         <Outlet />
       </main>
 
-      {/* Footer */}
-      <footer className="w-full max-w-[1400px] border-t border-border px-5 md:px-14 py-10 flex flex-col md:flex-row justify-between items-center gap-6 mt-auto">
-        <div className="flex flex-col gap-1 items-center md:items-start">
-          <span className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} Luxetide Studio. All rights reserved.</span>
-          <div className="flex gap-3 mt-1">
-            <Link to="/instagram-transcript" className="text-[10px] text-muted-foreground/60 hover:text-foreground transition-colors uppercase tracking-wider font-semibold">Instagram</Link>
-            <Link to="/tiktok-transcript" className="text-[10px] text-muted-foreground/60 hover:text-foreground transition-colors uppercase tracking-wider font-semibold">TikTok</Link>
-            <Link to="/youtube-transcript" className="text-[10px] text-muted-foreground/60 hover:text-foreground transition-colors uppercase tracking-wider font-semibold">YouTube</Link>
+      <footer className="w-full border-t border-white/10 px-5 md:px-10 py-10 mt-auto">
+        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between gap-8">
+          <div className="flex flex-col gap-2">
+            <span className="font-display font-semibold">Luxetide Studio</span>
+            <span className="text-xs text-muted-foreground">
+              © {new Date().getFullYear()} Luxetide Studio. All rights reserved.
+            </span>
+            <p className="text-xs text-muted-foreground max-w-sm">
+              Based in Puerto Escondido, Oaxaca. Working remotely since 2019.
+            </p>
           </div>
-        </div>
 
-        <div className="flex gap-6 items-center">
-          <a href="mailto:ryan@luxetidestudio.com" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Email</a>
-          <a href="https://linkedin.com/in/ryanxmas" target="_blank" rel="noreferrer" className="text-xs text-muted-foreground hover:text-foreground transition-colors">LinkedIn</a>
-          <a href="https://github.com/nomadproin90days" target="_blank" rel="noreferrer" className="text-xs text-muted-foreground hover:text-foreground transition-colors">GitHub</a>
-          <Link to="/contact" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Contact</Link>
+          <div className="flex flex-col gap-3 text-sm">
+            <span className="text-[11px] uppercase tracking-widest text-muted-foreground font-semibold">Contact</span>
+            <a className="hover:text-ember-soft" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+            <a className="hover:text-ember-soft" href={LINKEDIN_URL} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a className="hover:text-ember-soft" href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub</a>
+            <a className="hover:text-ember-soft" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">Instagram</a>
+            <Link className="hover:text-ember-soft" to="/contact">Contact</Link>
+          </div>
+
+          <div className="flex flex-col gap-3 text-sm">
+            <span className="text-[11px] uppercase tracking-widest text-muted-foreground font-semibold">Free transcript tools</span>
+            <Link className="hover:text-ember-soft" to="/instagram-transcript">Instagram transcript tool</Link>
+            <Link className="hover:text-ember-soft" to="/tiktok-transcript">TikTok transcript tool</Link>
+            <Link className="hover:text-ember-soft" to="/youtube-transcript">YouTube transcript tool</Link>
+            <Link className="hover:text-ember-soft" to="/#writing">Writing</Link>
+          </div>
         </div>
       </footer>
     </div>

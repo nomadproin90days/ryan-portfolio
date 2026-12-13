@@ -1,34 +1,10 @@
 import { motion } from "motion/react";
 import type { Variants } from "motion/react";
-import { useEffect, useState, useRef } from "react";
 import useHead from "../hooks/useHead";
+import { ROUTE_META, SITE_URL } from "../lib/site";
 
 const AnimatedNumber = ({ target, suffix = "", prefix = "" }: { target: number; suffix?: string; prefix?: string }) => {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const [hasStarted, setHasStarted] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting && !hasStarted) {
-        setHasStarted(true);
-        const duration = 2000;
-        const startTime = performance.now();
-        const update = (currentTime: number) => {
-          const elapsed = currentTime - startTime;
-          const progress = Math.min(elapsed / duration, 1);
-          const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-          setCount(Math.floor(easeProgress * target));
-          if (progress < 1) requestAnimationFrame(update);
-        };
-        requestAnimationFrame(update);
-      }
-    }, { threshold: 0.1 });
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [hasStarted, target]);
-
-  return <span ref={ref}>{prefix}{count}{suffix}</span>;
+  return <span>{prefix}{target}{suffix}</span>;
 };
 
 const stats = [
@@ -67,10 +43,10 @@ const contributions = [
     date: "July 30, 2025",
     title: "The 1:1 That Changed Everything",
     tag: "Growth",
-    description: "Candid 1:1 with the CEO. Two clients had escalated over incomplete domain redirects, slow communication, and perceived lack of technical knowledge. the CEO coached on email filters, GHL conversation management, and the importance of writing down unknowns rather than guessing.",
+    description: "Candid 1:1 with the CEO. Two clients had escalated over incomplete domain redirects, slow communication, and perceived lack of technical knowledge. The CEO coached on email filters, GHL conversation management, and the importance of writing down unknowns rather than guessing.",
     details: [
       "Gaps identified: email management, response time, domain/redirect knowledge",
-      "the CEO coached on bottom-to-top GHL conversation method",
+      "The CEO coached on bottom-to-top GHL conversation method",
       '"If you don\'t know something, say I\'ll find out. Never bluff the client."',
     ],
   },
@@ -98,13 +74,12 @@ const contributions = [
   },
   {
     date: "November 17, 2025",
-    title: "Pay Raise: $875 to $1,000 Biweekly",
+    title: "The raise, then the promotion",
     tag: "Milestone",
-    description: "Mercury records show the pay bump from $875 to $1,000 biweekly on November 17. This was the real promotion moment, before the formal title came months later.",
+    description: "In November 2025 I got a raise. The formal promotion came months later.",
     details: [
-      "Verified via Mercury payment records in Gmail",
-      "$875 biweekly (Jun-Oct) to $1,000 biweekly (Nov+)",
-      "Peak paycheck: $1,230 in February 2026 with bonuses",
+      "The raise landed in November 2025",
+      "The title followed in the spring",
     ],
   },
   {
@@ -201,36 +176,13 @@ const contributions = [
     date: "June 2026",
     title: "June Receipts: Verification and Expansion",
     tag: "The Present",
-    description: "Opened the month with the same revenue-ops loop: clear onboarding blockers, verify local search assets, and convert qualified accounts into SEO revenue. The first week added a Google Business Profile verification for a Carolinas home-services contractor and $2,998 in new SEO quarterly revenue across a Virginia cleaning company and a construction company.",
+    description: "Opened the month with the same revenue-ops loop: clear onboarding blockers, verify local search assets, and convert qualified accounts into SEO revenue. The first week added a Google Business Profile verification for a Carolinas home-services contractor and new SEO quarterly work for a Virginia cleaning company and a construction company.",
     details: [
-      "June 2: Cleaning company (Virginia) SEO Quarterly logged, $1,499 sale / $149.90 commission",
+      "June 2: SEO quarterly logged for a Virginia cleaning company",
       "June 3: Home-services contractor (Carolinas) Google Business Profile verified and recorded",
-      "June 4: Construction company SEO Quarterly logged, $1,499 sale / $149.90 commission",
+      "June 4: SEO quarterly logged for a construction company",
     ],
   },
-];
-
-const payHistory = [
-  { date: "Jun 16", amount: 875, label: "" },
-  { date: "Jul 2", amount: 875, label: "" },
-  { date: "Jul 16", amount: 875, label: "" },
-  { date: "Aug 1", amount: 1750, label: "Back-pay" },
-  { date: "Sep 2", amount: 950, label: "" },
-  { date: "Sep 16", amount: 875, label: "" },
-  { date: "Oct 1", amount: 875, label: "" },
-  { date: "Oct 16", amount: 875, label: "Last $875" },
-  { date: "Nov 17", amount: 1000, label: "RAISE" },
-  { date: "Dec 1", amount: 1000, label: "" },
-  { date: "Dec 16", amount: 1000, label: "" },
-  { date: "Dec 30", amount: 1100, label: "Bonus" },
-  { date: "Jan 15", amount: 1000, label: "" },
-  { date: "Feb 2", amount: 1050, label: "" },
-  { date: "Feb 17", amount: 1230, label: "Peak" },
-  { date: "Mar 2", amount: 1000, label: "" },
-  { date: "Mar 16", amount: 1000, label: "" },
-  { date: "Apr 1", amount: 1000, label: "" },
-  { date: "Apr 16", amount: 1000, label: "" },
-  { date: "May 1", amount: 1000, label: "" },
 ];
 
 const timeline = [
@@ -239,7 +191,7 @@ const timeline = [
   { date: "Jul 30, 2025", event: "Pivotal 1:1 with the CEO. Gaps identified. Growth plan set." },
   { date: "Aug - Sep", event: "Technical mastery sprint: domains, A2P, GHL workflows" },
   { date: "Oct - Nov", event: "Portfolio past 80+. Mentoring new CSMs with live call training." },
-  { date: "Nov 17, 2025", event: "Pay raise from $875 to $1,000 biweekly via Mercury." },
+  { date: "Nov 17, 2025", event: "Raise in November. The promotion followed in the spring." },
   { date: "Dec 2025", event: "Daily 1:1s with 5 team members. 6+ calls per day." },
   { date: "Jan 2026", event: "Company restructuring. Already doing what they formalized." },
   { date: "Feb 2026", event: "CS Platform Command Center built. Task Dashboard live." },
@@ -261,15 +213,15 @@ const fadeUp: Variants = {
 
 export default function Journey() {
   useHead({
-    title: "Agency Journey | Ryan Christmas",
-    description: "From mock calls on day one to #1 on the company leaderboard in 12 months. A chronological record of growth at a digital marketing agency.",
-    canonical: "https://luxetidestudio.com/journey",
+    title: ROUTE_META["/journey"].title,
+    description: ROUTE_META["/journey"].description,
+    canonical: `${SITE_URL}/journey`,
   });
 
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="w-full flex flex-col items-center">
       {/* HERO */}
-      <section className="w-full max-w-[1080px] px-5 md:px-14 pt-28 pb-16">
+      <section className="w-full max-w-[1080px] px-5 md:px-14 pt-10 pb-16">
         <motion.p variants={fadeUp} initial="hidden" animate="visible" className="text-xs tracking-widest uppercase text-muted-foreground font-semibold mb-5">
           Digital Marketing Agency / Customer Success
         </motion.p>
@@ -282,7 +234,7 @@ export default function Journey() {
         </motion.h1>
         <motion.div variants={fadeUp} initial="hidden" animate="visible" className="flex flex-wrap gap-8 text-sm text-muted-foreground mb-8">
           <div><span className="text-foreground font-medium">Role:</span> CSM / Team Lead / Revenue Operator</div>
-          <div><span className="text-foreground font-medium">Period:</span> June 2025 - Present</div>
+          <div><span className="text-foreground font-medium">Period:</span> June 2025 – June 2026</div>
           <div><span className="text-foreground font-medium">Churn:</span> 3.4% (company avg 6.3%)</div>
         </motion.div>
       </section>
@@ -301,32 +253,8 @@ export default function Journey() {
         </div>
       </section>
 
-      {/* PAY CHART */}
-      <section className="w-full max-w-[1080px] px-5 md:px-14 mb-20">
-        <motion.p variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} className="text-xs tracking-widest uppercase text-muted-foreground font-semibold mb-4">
-          Compensation
-        </motion.p>
-        <motion.h2 variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }}
-          className="text-3xl md:text-5xl font-bold tracking-tighter mb-10" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-          Pay progression, verified from Mercury via Gmail.
-        </motion.h2>
-        <div className="flex items-end gap-[3px] md:gap-2 h-[220px] overflow-x-auto pb-2">
-          {payHistory.map((pay, i) => {
-            const maxAmount = 1750;
-            const height = Math.max((pay.amount / maxAmount) * 180, 16);
-            const isRaise = pay.label === "RAISE";
-            return (
-              <motion.div key={i} initial={{ opacity: 0, scaleY: 0 }} whileInView={{ opacity: 1, scaleY: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.03 }}
-                className="flex flex-col items-center gap-1 flex-1 min-w-[28px] origin-bottom">
-                <span className="text-[9px] text-muted-foreground font-medium">${pay.amount.toLocaleString()}</span>
-                <div className={`w-full rounded-t-sm transition-colors ${isRaise ? "bg-emerald-500" : "bg-black/20 dark:bg-white/20 hover:bg-black/30 dark:hover:bg-white/30"}`} style={{ height: `${height}px` }} />
-                <span className="text-[8px] text-muted-foreground">{pay.date}</span>
-                {pay.label && <span className={`text-[8px] font-bold ${isRaise ? "text-emerald-400" : "text-muted-foreground"}`}>{pay.label}</span>}
-              </motion.div>
-            );
-          })}
-        </div>
-        <p className="text-xs text-muted-foreground mt-4">$875/biweekly (Jun-Oct 2025) → $1,000/biweekly (Nov 2025+) → $1,230 peak with bonuses (Feb 2026)</p>
+      <section className="w-full max-w-[1080px] px-5 md:px-14 mb-10">
+        <p className="text-muted-foreground">In November 2025 I got a raise. The formal promotion came months later.</p>
       </section>
 
       {/* STORY */}
@@ -685,7 +613,7 @@ export default function Journey() {
             <div>
               <p className="text-xs tracking-widest uppercase text-emerald-400 font-semibold mb-4">First Recording</p>
               <h3 className="text-2xl md:text-3xl font-bold tracking-tighter mb-4" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                June 5, 2025: Mock Calls
+                June 2, 2025: Mock Calls
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 Day one action items from the CEO: "Watch DFW call recording to study referral asking technique." "Practice onboarding call flow solo." "Prepare for next mock call session tomorrow, same time."

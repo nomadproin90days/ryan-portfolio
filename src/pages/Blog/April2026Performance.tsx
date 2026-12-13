@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Link } from "react-router";
 import useHead from "../../hooks/useHead";
+import { ROUTE_META, SITE_URL } from "../../lib/site";
 
 const metrics = [
   { value: "3.4%", label: "monthly churn", detail: "2 churns across 138 clients. Company avg: 6.3%" },
@@ -24,16 +25,15 @@ const wins = [
   },
   {
     title: "Synced the operating layer",
-    body: "I updated the local Supabase client layer with Ryan Grant customer data from the CS Platform, normalizing 143 matched customer records and giving the internal tooling a cleaner source for client prioritization, outreach, and churn visibility."
+    body: "I updated the local Supabase client layer with Ryan Christmas customer data from the CS Platform, normalizing 143 matched customer records and giving the internal tooling a cleaner source for client prioritization, outreach, and churn visibility."
   },
 ];
 
 export default function April2026Performance() {
   useHead({
-    title: "April 2026 Performance Recap | Ryan Christmas",
-    description:
-      "A monthly performance recap covering churn, SEO upsells, client operations, and system improvements across a large customer success portfolio.",
-    canonical: "https://luxetidestudio.com/blog/april-2026-performance",
+    title: ROUTE_META["/blog/april-2026-performance"].title,
+    description: ROUTE_META["/blog/april-2026-performance"].description,
+    canonical: `${SITE_URL}/blog/april-2026-performance`,
     schema: {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
@@ -48,7 +48,7 @@ export default function April2026Performance() {
         name: "Luxetide Studio",
       },
       description:
-        "A monthly performance recap covering churn, SEO upsells, client operations, and system improvements across a large customer success portfolio.",
+        ROUTE_META["/blog/april-2026-performance"].description,
     },
   });
 
@@ -62,7 +62,7 @@ export default function April2026Performance() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="w-full max-w-[1080px] mx-auto px-5 md:px-14 pt-28 pb-24"
+      className="w-full max-w-[1080px] mx-auto px-5 md:px-14 pt-10 pb-24"
     >
       <Link to="/#writing" className="text-sm font-medium text-muted-foreground hover:text-foreground mb-10 inline-flex items-center gap-2">
         ← Back to writing

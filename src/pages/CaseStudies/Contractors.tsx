@@ -12,7 +12,7 @@ export default function ContractorsPage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-32 pb-20 flex flex-col items-start min-h-[70vh]"
+      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-10 pb-20 flex flex-col items-start min-h-[70vh]"
     >
       <Link to="/#projects" className="text-sm font-medium text-muted-foreground hover:text-foreground mb-12 flex items-center gap-2">
         ← Back to Projects
@@ -61,11 +61,11 @@ export default function ContractorsPage() {
         },
         { 
           title: "The Solution", 
-          desc: "We deployed a master GoHighLevel snapshot architecture. By separating core automations into linked snapshots, we achieved 1-click feature propagation. Lead capture forms, pipeline stages, and follow-up sequences were standardized using custom variables so each account felt fully white-labeled to the specific contractor."
+          desc: "I deployed a master GoHighLevel snapshot architecture. By separating core automations into linked snapshots, a feature update could propagate from the master snapshot. Lead capture forms, pipeline stages, and follow-up sequences were standardized using custom variables so each account felt fully white-labeled to the specific contractor."
         },
         { 
           title: "The Results", 
-          desc: "Centralized management of 184 active sub-accounts with zero engineering overhead per new sign-up. New contractors are fully provisioned and automated within 48 hours. Sales closure rates improved uniformly by 18% across the network."
+          desc: "Centralized management of 184 active sub-accounts. New contractors were provisioned from the shared snapshot instead of a custom build each time, and follow-up and pipeline setup stayed consistent across the network."
         }
       ].map((section, idx) => (
         <motion.section 

@@ -2,45 +2,68 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://luxetidestudio.com/</loc>
-    <lastmod>2026-03-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://luxetidestudio.com/about</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://luxetidestudio.com/content</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luxetidestudio.com/digital-nomads</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxetidestudio.com/contact</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://luxetidestudio.com/case-studies/contractors</loc>
-    <lastmod>2026-03-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://luxetidestudio.com/case-studies/healthcare</loc>
-    <lastmod>2026-03-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://luxetidestudio.com/case-studies/csm-operations</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luxetidestudio.com/case-studies/clarity</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://luxetidestudio.com/blog/april-2026-performance</loc>
-    <lastmod>2026-04-29</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <url>
-    <loc>https://luxetidestudio.com/case-studies/clarity</loc>
-    <changefreq>monthly</changefreq>
-  </url>
   <url>
     <loc>https://luxetidestudio.com/journey</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://luxetidestudio.com/contact</loc>
-    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

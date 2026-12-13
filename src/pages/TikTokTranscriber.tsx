@@ -149,7 +149,7 @@ export default function TikTokTranscriber() {
           TikTok Video Transcript Generator
         </h1>
         <p className="text-muted-foreground text-lg max-w-xl mx-auto leading-relaxed">
-          Transcribe videos from any platform. Free forever, no limits, no accounts required.
+          Transcribe videos from any platform. Free, no account required.
         </p>
         <div className="flex gap-2 justify-center mt-6 flex-wrap">
           {["Instagram Reels", "TikTok", "YouTube Shorts", "Twitter/X", "Facebook"].map(p => (
