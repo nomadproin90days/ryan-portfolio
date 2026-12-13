@@ -73,8 +73,7 @@ export default function Layout() {
         </div>
 
         <div className="flex gap-6 items-center">
-          <a href="mailto:iamryanxmas@gmail.com" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Email</a>
-          <a href="https://wa.me/16194166678" target="_blank" rel="noreferrer" className="text-xs text-muted-foreground hover:text-foreground transition-colors">WhatsApp</a>
+          <a href="mailto:ryan@luxetidestudio.com" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Email</a>
           <a href="https://linkedin.com/in/ryanxmas" target="_blank" rel="noreferrer" className="text-xs text-muted-foreground hover:text-foreground transition-colors">LinkedIn</a>
           <a href="https://github.com/nomadproin90days" target="_blank" rel="noreferrer" className="text-xs text-muted-foreground hover:text-foreground transition-colors">GitHub</a>
           <Link to="/contact" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Contact</Link>
