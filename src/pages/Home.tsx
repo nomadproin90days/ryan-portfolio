@@ -83,7 +83,7 @@ export default function Home() {
               <strong className="text-foreground font-medium">Ryan Christmas</strong> builds revenue operations for service businesses — retention, automation, and the software underneath. 138 accounts at 3.4% churn, then the systems that made it repeatable.
             </motion.p>
             <motion.p variants={heroItem} className="text-base text-muted-foreground leading-relaxed flex-1">
-              Based in <strong className="text-foreground font-medium">Puerto Escondido, Oaxaca</strong>. Originally from Toronto, Canada. Working remotely across time zones since 2023.
+              Based in <strong className="text-foreground font-medium">Puerto Escondido, Oaxaca</strong>. Originally from Toronto, Canada. Working remotely across time zones since 2019.
             </motion.p>
           </div>
           <motion.div variants={heroItem}>

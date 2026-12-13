@@ -60,9 +60,7 @@ Key elements from that template applied here:
 - **Company:** Luxetide Studio
 - **Title:** AI Implementation Specialist, CRM & Automation Architect, GoHighLevel Expert
 - **Email:** ryan@luxetidestudio.com
-- **Personal email:** iamryanxmas@gmail.com
 - **Mobile (MX):** +52 954 177 2437
-- **WhatsApp:** +1 619 416 6678
 - **Hometown:** Toronto, Canada (Canadian citizen)
 - **Based:** Puerto Escondido, Oaxaca, Mexico (remote-first)
 - **GitHub:** github.com/nomadproin90days
