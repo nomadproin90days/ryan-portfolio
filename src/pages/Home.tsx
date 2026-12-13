@@ -104,8 +104,8 @@ export default function Home() {
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="w-full">
       <section className="w-full max-w-[1400px] mx-auto px-5 md:px-10 pt-12 md:pt-20 pb-8">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ember-soft mb-5">Luxetide Studio</p>
-        <h1 className="font-display text-[2rem] sm:text-5xl lg:text-6xl font-bold leading-[1.02] tracking-tight text-balance max-w-5xl">
-          I find the money you&apos;re already losing from leads, follow-up and visibility, then I fix it so you don&apos;t have to think about it.
+        <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold leading-[0.95] tracking-tight text-balance max-w-[12em]">
+          Solving the problems service businesses care about.
         </h1>
         <p className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl">
           Built for home service businesses first, and the agencies that serve them.
