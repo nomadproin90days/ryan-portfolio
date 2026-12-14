@@ -11,7 +11,6 @@ const fit = [
   "You run an agency and want to take on more clients without hiring.",
   "You or your clients don't have time to answer everyone who reaches out.",
   "Your website, Google Business Profile or reviews (or your clients') look outdated.",
-  "You keep saying \"I should be posting\" and never do.",
   "You don't have anyone you trust to run it all.",
 ];
 
@@ -31,11 +30,6 @@ const problems = [
     title: "Look as good as you work.",
     problem: "Outdated online presence",
     body: "I update websites, Google Business Profiles and reviews, for home service businesses and agency clients, so people who look them up find them and trust what they see.",
-  },
-  {
-    title: "Your calls become content.",
-    problem: "\"I should be posting but won't\"",
-    body: "I cut short clips from recorded calls and talks, so you or your clients show up online without filming anything new.",
   },
   {
     title: "Someone you can hand it to.",
@@ -238,7 +232,7 @@ export default function Home() {
       <section id="services" className="w-full max-w-[1400px] mx-auto px-5 md:px-10 mb-24" aria-labelledby="services-heading">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ember-soft mb-4">What I Do</p>
         <h2 id="services-heading" className="font-display text-4xl md:text-6xl font-bold tracking-tight">
-          Five problems I fix for you.
+          Four problems I fix for you.
         </h2>
         <p className="mt-4 text-muted-foreground max-w-2xl">For home service businesses and the agencies that serve them.</p>
 
