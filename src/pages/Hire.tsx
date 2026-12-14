@@ -20,7 +20,7 @@ export default function HirePage() {
       exit={{ opacity: 0 }}
       className="w-full flex flex-col items-center"
     >
-      <section className="w-full max-w-[1080px] px-5 md:px-14 pt-32 pb-16">
+      <section className="w-full max-w-[1080px] px-5 md:px-14 pt-10 pb-16">
         <motion.p variants={fadeUp} initial="hidden" animate="visible" className="text-xs tracking-widest uppercase text-muted-foreground font-semibold mb-4">
           For hiring teams
         </motion.p>

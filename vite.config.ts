@@ -30,6 +30,9 @@ export default defineConfig({
       prerenderScript: path.resolve(__dirname, 'src/prerender.tsx'),
       additionalPrerenderRoutes: [
         '/',
+        '/about',
+        '/content',
+        '/digital-nomads',
         '/case-studies/contractors',
         '/case-studies/healthcare',
         '/case-studies/csm-operations',

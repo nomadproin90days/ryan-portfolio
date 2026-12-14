@@ -12,7 +12,7 @@ export default function ClarityPage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-32 pb-20 flex flex-col items-start min-h-[70vh]"
+      className="w-full max-w-[1000px] mx-auto px-5 md:px-14 pt-10 pb-20 flex flex-col items-start min-h-[70vh]"
     >
       <Link to="/#projects" className="text-sm font-medium text-muted-foreground hover:text-foreground mb-12 flex items-center gap-2">
         ← Back to Projects

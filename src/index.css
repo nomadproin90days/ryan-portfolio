@@ -6,14 +6,17 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-border: #eeeeee;
-  --color-background: #ffffff;
-  --color-foreground: #111111;
-  --color-primary: #111111;
-  --color-primary-foreground: #ffffff;
-  --color-muted: #f4f4f5;
-  --color-muted-foreground: #666666;
-  --color-accent: #3b82f6;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-background: #0e0d0b;
+  --color-foreground: #f4efe8;
+  --color-primary: #ff6a1a;
+  --color-primary-foreground: #1a0e06;
+  --color-muted: #1c1a17;
+  --color-muted-foreground: #c4bbb0;
+  --color-accent: #ff6a1a;
+  --color-ember: #ff6a1a;
+  --color-ember-soft: #ffc7a1;
+  --color-ink: #1a0e06;
 
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
@@ -29,25 +32,27 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
+  --background: #0e0d0b;
+  --foreground: #f4efe8;
+  --card: #171512;
+  --card-foreground: #f4efe8;
+  --popover: #171512;
+  --popover-foreground: #f4efe8;
+  --primary: #ff6a1a;
+  --primary-foreground: #1a0e06;
+  --secondary: #241f1a;
+  --secondary-foreground: #f4efe8;
+  --muted: #1c1a17;
+  --muted-foreground: #c4bbb0;
+  --accent: #ff6a1a;
+  --accent-foreground: #1a0e06;
+  --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: 0 0% 98%;
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: rgba(255, 255, 255, 0.12);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #ff6a1a;
+  --site-header: 6.75rem;
+  color-scheme: dark;
   --radius: 0.625rem;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
@@ -65,20 +70,20 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: #0e0d0b;
+  --foreground: #f4efe8;
+  --card: #171512;
+  --card-foreground: #f4efe8;
+  --popover: #171512;
+  --popover-foreground: #f4efe8;
+  --primary: #ff6a1a;
+  --primary-foreground: #1a0e06;
+  --secondary: #241f1a;
+  --secondary-foreground: #f4efe8;
+  --muted: #1c1a17;
+  --muted-foreground: #c4bbb0;
+  --accent: #ff6a1a;
+  --accent-foreground: #1a0e06;
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: 0 0% 98%;
   --border: oklch(1 0 0 / 10%);
@@ -111,18 +116,23 @@
     overflow-x: hidden;
   }
 
-  /* Grain Overlay */
   body::before {
     content: "";
     position: fixed;
-    top: 0; left: 0; width: 100%; height: 100%;
-    background: url('https://grainy-gradients.vercel.app/noise.svg');
-    opacity: 0.04;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 0.6px, transparent 0.6px);
+    background-size: 3px 3px;
+    opacity: 0.25;
     pointer-events: none;
-    z-index: 9999;
+    z-index: 30;
   }
 
-  ::selection { background: var(--color-foreground); color: var(--color-background); }
+  ::selection { background: #ff6a1a; color: #1a0e06; }
+
+  :focus-visible {
+    outline: 2px solid #ff6a1a;
+    outline-offset: 3px;
+  }
   html {
     @apply font-sans;
   }
@@ -130,6 +140,98 @@
 
 html {
   scroll-behavior: smooth;
+}
+
+#services,
+#projects,
+#writing,
+#testimonial,
+#free-pdf,
+#waitlist,
+#content {
+  scroll-margin-top: calc(var(--site-header) + 0.75rem);
+}
+
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+@layer components {
+.field {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  padding: 0.7rem 0;
+  color: var(--foreground);
+}
+
+.field::placeholder {
+  color: rgba(196, 187, 176, 0.7);
+}
+
+.field:focus {
+  outline: none;
+  border-bottom-color: #ff6a1a;
+}
+
+.btn-ember {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #ff6a1a;
+  color: #1a0e06;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: 999px;
+  padding: 0.9rem 1.4rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-ember:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(255, 106, 26, 0.28);
+}
+
+.btn-ember:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #ffc7a1;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.btn-ghost:hover {
+  text-decoration: underline;
+}
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn-ember {
+    transition: none;
+  }
 }
 
 @theme inline {
