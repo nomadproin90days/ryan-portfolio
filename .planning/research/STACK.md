@@ -15,7 +15,7 @@
 | GoHighLevel (LC Email) | Agency plan / existing sub-account | CRM, pipeline tracking, sequence automation, booking | Ryan is already expert-level; no learning curve, zero additional platform cost; handles contacts, pipelines, workflows, and calendar natively |
 | Instantly.ai | Growth ($37/mo) or Hypergrowth ($97/mo) | Dedicated cold email sending + built-in warmup | GHL's LC Email has no native warmup and enforces a 3-strike spam policy that can permanently block your sub-account; Instantly includes unlimited warmup on all plans, unlimited sending accounts, and a 4.2M+ warmup network — the right tool for cold outreach at volume |
 | Apollo.io | Basic ($49/mo) or Free (testing) | Prospect list building and export | 275M+ contact database with deep SMB filters; easiest path from "I want insurance agency owners in Ohio" to a verified CSV; Basic plan unlocks unlimited exports and sequences |
-| ZeroBounce | Pay-as-you-go ($0.0195/credit) | Email verification before sending | Credits never expire; buying 2,000 credits ($39) covers ~400 verified send-ready lists before loading into Instantly; keeps bounce rate under the 2% threshold that triggers ISP flags |
+| ZeroBounce | Pay-as-you-go (1.95 cents per credit) | Email verification before sending | Credits never expire; buying 2,000 credits ($39) covers ~400 verified send-ready lists before loading into Instantly; keeps bounce rate under the 2% threshold that triggers ISP flags |
 | Namecheap | ~$12/domain/year | Secondary sending domain registration | Do NOT send cold email from luxetidestudio.com; register 2-3 variant domains (luxetide.co, ryanxmas.com, etc.) for sending; Namecheap includes free WHOIS privacy and has the simplest DNS dashboard for SPF/DKIM/DMARC setup |
 | Google Workspace | Business Starter ($6/user/mo) | Mailboxes on secondary domains | Google inboxes have the highest deliverability reputation with ISPs in 2026; create 2-3 inboxes per secondary domain, max 30-50 sends/day per inbox; each inbox needs its own Workspace seat |
 
@@ -121,7 +121,7 @@ Interested prospects who reply get pushed into GHL via webhook. GHL then handles
 | Apollo.io Basic | $49/mo | Can cancel after list-building phase |
 | ZeroBounce | $39 one-time | 2,000 credits, covers first few months |
 | Make | Free | Free tier sufficient for 1-2 webhook workflows |
-| GHL | $0 incremental | Already paying for agency plan |
+| GHL | No incremental charge | Already paying for agency plan |
 | **Total MVP** | **~$112-150/mo** | Drops to ~$63/mo once Apollo is cancelled after initial list building |
 
 ---

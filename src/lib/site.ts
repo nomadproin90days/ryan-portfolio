@@ -41,7 +41,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/digital-nomads": {
     title: "Get Paid After Landing Abroad | Luxetide Studio",
     description:
-      "Free PDF: the 7 remote gigs Ryan Christmas used after landing abroad with $0. For people planning a move who want income before the money runs out.",
+      "Free PDF: the 7 remote gigs Ryan Christmas used after moving abroad. For people planning a move who want income before the money runs out.",
   },
   "/contact": {
     title: "Contact | Luxetide Studio",
