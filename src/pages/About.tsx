@@ -61,12 +61,12 @@ export default function About() {
         <h2 id="started-heading" className="font-display text-3xl md:text-4xl font-bold tracking-tight">Where I started</h2>
         <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed max-w-3xl">
           <p>Toronto-born. Fully remote since 2019. I left Canada and built my own agency from abroad.</p>
-          <p>When it fell apart, I rebuilt it from the ground up, sharper. Now I fix what quietly kills service businesses: missed leads, dead follow-up, and an online presence nobody trusts.</p>
+          <p>In 2022 I sold it. Now I fix what quietly kills service businesses: missed leads, dead follow-up, and an online presence nobody trusts.</p>
         </div>
       </section>
 
       <section className="mt-14" aria-labelledby="rebuilt-heading">
-        <h2 id="rebuilt-heading" className="font-display text-3xl md:text-4xl font-bold tracking-tight">How I rebuilt</h2>
+        <h2 id="rebuilt-heading" className="font-display text-3xl md:text-4xl font-bold tracking-tight">What came next</h2>
         <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed max-w-3xl">
           <p>I went back to the work I knew best: looking after clients and selling. I&apos;ve now spent five years in client success and sales, and more than 14 months hands-on inside GoHighLevel across agencies.</p>
           <p>At my most recent agency I managed the largest client book in the company: 138 active accounts and $44.7K in monthly recurring revenue. I held monthly churn at 3.4% against a company average of 6.3%, and I finished #1 on the CSM leaderboard for MRR, upsells and commission.</p>
