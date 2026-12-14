@@ -42,15 +42,14 @@ export default function DigitalNomads() {
         <h2 id="story-heading" className="font-display text-3xl font-bold tracking-tight">My story, short version</h2>
         <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed">
           <p>I&apos;ve worked remotely since 2019. After moving abroad, I built an agency doing $8,000–$10,000 a month.</p>
-          <p>In August 2022 I lost it. I hit $0, living in a hostel abroad, with my permits about to expire. I rebuilt from scratch, one real remote gig at a time.</p>
-          <p>I&apos;m not a guru. I&apos;m a guy who hit $0 in a hostel abroad and rebuilt it with real gigs.</p>
+          <p>In August 2022 it fell apart. I rebuilt it from the ground up, sharper, one real remote gig at a time.</p>
         </div>
       </section>
 
       <section id="free-pdf" className="mt-14 rounded-3xl border border-ember/40 bg-ember/10 p-6 md:p-8 scroll-mt-32" aria-labelledby="pdf-heading">
         <h2 id="pdf-heading" className="font-display text-3xl font-bold tracking-tight">Free download</h2>
         <p className="mt-4 text-lg leading-relaxed">
-          How I Got Paid After Landing Abroad With $0 — the 7 remote gigs I actually used
+          How I Got Paid After Moving Abroad — the 7 remote gigs I actually used
         </p>
         <div className="mt-6 max-w-md">
           <LeadForm
