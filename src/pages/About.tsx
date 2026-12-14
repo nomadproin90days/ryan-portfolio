@@ -60,8 +60,8 @@ export default function About() {
       <section className="mt-16" aria-labelledby="started-heading">
         <h2 id="started-heading" className="font-display text-3xl md:text-4xl font-bold tracking-tight">Where I started</h2>
         <div className="mt-4 space-y-4 text-muted-foreground leading-relaxed max-w-3xl">
-          <p>I&apos;m Canadian, originally from Toronto. I&apos;ve worked remotely since 2019. After moving abroad, I built an agency that was doing $8,000–$10,000 a month.</p>
-          <p>In August 2022 I lost it. I went to $0, living in a hostel, with my permits about to expire. There was no safety net and no shortcut. I had to rebuild from scratch.</p>
+          <p>I&apos;m Canadian, originally from Toronto, and I&apos;ve worked remotely since 2019. After moving abroad, I built and ran my own agency.</p>
+          <p>Later I rebuilt my business from the ground up. That taught me what actually keeps a service business growing: leads that get answered, follow-up that happens, and an online presence people trust.</p>
         </div>
       </section>
 
