@@ -1,12 +1,12 @@
 const videos = [
   {
-    src: "https://drive.google.com/file/d/1zV3c81R3YVsprdKmFlgTVjeYFUl1FFLO/preview",
+    src: "/video/jorge-zamora-testimonial.mp4",
     title: "Jorge Zamora on his new ZZ Quality Inspections website",
     heading: "Jorge on his new website",
     meta: "Jorge Zamora · ZZ Quality Inspections · 31 seconds",
   },
   {
-    src: "https://drive.google.com/file/d/1sqYLS5eeHL3axkabGSfUxTwD6UJ8Clgd/preview",
+    src: "/video/jorge-zamora-google-indexing.mp4",
     title: "Ryan walking Jorge through how his website got indexed by Google",
     heading: "How his site got found on Google",
     meta: "Walking Jorge through crawling, indexing and his first traffic · 38 seconds",
@@ -45,14 +45,15 @@ export default function ClientRelationships() {
           {videos.map((video) => (
             <figure key={video.src}>
               <div className="relative w-full aspect-[9/16] overflow-hidden rounded-2xl border border-white/10 bg-black">
-                <iframe
-                  src={video.src}
+                <video
+                  controls
+                  preload="none"
+                  playsInline
                   title={video.title}
-                  className="absolute inset-0 h-full w-full"
-                  allow="autoplay; encrypted-media; picture-in-picture"
-                  allowFullScreen
-                  loading="lazy"
-                />
+                  className="absolute inset-0 h-full w-full object-cover"
+                >
+                  <source src={video.src} type="video/mp4" />
+                </video>
               </div>
               <figcaption className="mt-3 text-sm">
                 <span className="font-semibold">{video.heading}</span>
