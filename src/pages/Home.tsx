@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Link } from "react-router";
 import BookCall from "../components/BookCall";
+import ClientRelationships from "../components/ClientRelationships";
 import useHead from "../hooks/useHead";
 import { OG_IMAGE, ROUTE_META, SITE_URL } from "../lib/site";
 
@@ -228,6 +229,8 @@ export default function Home() {
           </ul>
         </div>
       </section>
+
+      <ClientRelationships />
 
       <section id="services" className="w-full max-w-[1400px] mx-auto px-5 md:px-10 mb-24" aria-labelledby="services-heading">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ember-soft mb-4">What I Do</p>
